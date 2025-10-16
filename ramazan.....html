@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Мой сайт — Портфолио</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Имя Фамилия</h1>
+      <nav class="nav">
+        <a href="#about">Обо мне</a>
+        <a href="#works">Работы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container">
+        <h2>Привет! Я веб-разработчик</h2>
+        <p>Делаю простые и быстрые сайты на HTML, CSS и JavaScript.</p>
+        <a class="btn" href="#contact">Связаться</a>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>Обо мне</h3>
+      <p>Небольшой текст о вас: навыки, опыт, чем интересуетесь. Здесь можно добавить своё образование, язык(и) и т.д.</p>
+      <ul class="skills">
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Адаптивный дизайн</li>
+      </ul>
+    </section>
+
+    <section id="works" class="container works">
+      <h3>Примеры работ</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>Проект 1</h4>
+          <p>Короткое описание проекта. Ссылка или скриншот.</p>
+          <a href="#" class="card-link">Посмотреть</a>
+        </article>
+
+        <article class="card">
+          <h4>Проект 2</h4>
+          <p>Короткое описание проекта. Ссылка или скриншот.</p>
+          <a href="#" class="card-link">Посмотреть</a>
+        </article>
+
+        <article class="card">
+          <h4>Проект 3</h4>
+          <p>Короткое описание проекта. Ссылка или скриншот.</p>
+          <a href="#" class="card-link">Посмотреть</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Контакты</h3>
+      <p>Напишите мне сообщение:</p>
+      <form id="contactForm">
+        <label>
+          Имя
+          <input type="text" name="name" placeholder="Ваше имя" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="email@example.com" required />
+        </label>
+        <label>
+          Сообщение
+          <textarea name="message" rows="5" placeholder="Текст сообщения" required></textarea>
+        </label>
+        <button type="submit" class="btn">Отправить</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Имя Фамилия — Все права защищены</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
